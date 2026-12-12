@@ -9,7 +9,8 @@
 <meta property="og:description" content="Patili dostlarınız için özenli veteriner hekimliği. Haftanın 7 günü 10:00–21:00.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1770836037793-95bdbf190f71?w=1200&h=630&fit=crop">
 <meta name="theme-color" content="#0e4a55">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230e4a55'/><g fill='%23ffffff'><ellipse cx='32' cy='41' rx='11' ry='9'/><circle cx='18' cy='28' r='5'/><circle cx='26' cy='19' r='5'/><circle cx='38' cy='19' r='5'/><circle cx='46' cy='28' r='5'/></g></svg>">
+<link rel="icon" type="image/webp" href="logo.webp">
+<link rel="apple-touch-icon" href="logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
@@ -290,6 +291,9 @@ footer .about{margin-top:1.1rem;max-width:22rem}
   .ccard .btns{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+.logo-img{width:56px;height:56px;border-radius:50%;flex:none;display:block;object-fit:cover;background:#fff}
+.chat-head .logo-img{width:40px;height:40px}
+@media (max-width:560px){header .logo-img{width:48px;height:48px}}
 </style>
 </head>
 <body>
@@ -312,7 +316,7 @@ footer .about{margin-top:1.1rem;max-width:22rem}
 <header>
   <div class="wrap nav">
     <a href="#" class="logo" aria-label="Lego Veteriner ana sayfa">
-      <span class="logo-mark"><svg width="26" height="26" viewBox="0 0 64 64" fill="#fff"><ellipse cx="32" cy="42" rx="12" ry="10"/><circle cx="16" cy="28" r="6"/><circle cx="26" cy="16" r="6"/><circle cx="38" cy="16" r="6"/><circle cx="48" cy="28" r="6"/></svg></span>
+      <img class="logo-img" src="logo.webp" alt="Lego Veteriner logosu" width="56" height="56">
       <span class="logo-txt"><b>Lego Veteriner</b><span>Yıldırım · Bursa</span></span>
     </a>
     <nav class="menu" id="menu">
@@ -578,7 +582,7 @@ footer .about{margin-top:1.1rem;max-width:22rem}
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <a href="#" class="logo"><span class="logo-mark"><svg width="26" height="26" viewBox="0 0 64 64" fill="#fff"><ellipse cx="32" cy="42" rx="12" ry="10"/><circle cx="16" cy="28" r="6"/><circle cx="26" cy="16" r="6"/><circle cx="38" cy="16" r="6"/><circle cx="48" cy="28" r="6"/></svg></span><span class="logo-txt"><b>Lego Veteriner</b><span>Yıldırım · Bursa</span></span></a>
+        <a href="#" class="logo"><img class="logo-img" src="logo.webp" alt="Lego Veteriner logosu" width="56" height="56"><span class="logo-txt"><b>Lego Veteriner</b><span>Yıldırım · Bursa</span></span></a>
         <p class="about">Kedi, köpek ve kuş dostlarımız için özenli, takipli ve şeffaf veteriner hekimliği. Haftanın 7 günü hizmetinizdeyiz.</p>
       </div>
       <div><h4>Klinik</h4><ul><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="#hizmetler">Hizmetler</a></li><li><a href="#yorumlar">Yorumlar</a></li><li><a href="#sokak">Sokak Dostları</a></li></ul></div>
@@ -591,7 +595,7 @@ footer .about{margin-top:1.1rem;max-width:22rem}
 
 <div class="chat" id="chat">
   <div class="chat-box" role="dialog" aria-label="Hızlı iletişim">
-    <div class="chat-head"><span class="logo-mark"><svg width="20" height="20" viewBox="0 0 64 64" fill="#fff"><ellipse cx="32" cy="42" rx="12" ry="10"/><circle cx="16" cy="28" r="6"/><circle cx="26" cy="16" r="6"/><circle cx="38" cy="16" r="6"/><circle cx="48" cy="28" r="6"/></svg></span><div><b>Lego Veteriner</b><span class="js-status">Her gün 10:00 – 21:00</span></div><button class="chat-close" id="chatClose" aria-label="Kapat">×</button></div>
+    <div class="chat-head"><img class="logo-img" src="logo.webp" alt="" width="40" height="40"><div><b>Lego Veteriner</b><span class="js-status">Her gün 10:00 – 21:00</span></div><button class="chat-close" id="chatClose" aria-label="Kapat">×</button></div>
     <div class="chat-body">
       <div class="bubble">Merhaba! 🐾 Size nasıl yardımcı olabiliriz?</div>
       <a class="chat-opt" href="https://wa.me/905301744970?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Randevu talep et</a>
